@@ -3,7 +3,7 @@
 window.CLEWSCO = {
   CONTACT_EMAIL: "",
   // The Archive currently lives inside the church site; switch this once it has its own site again.
-  ARCHIVE_URL: "https://tribbles69.github.io/Church-of-barbelo-/archive/",
+  ARCHIVE_URL: "https://tribbles69.github.io/pleroma-archive/",
 };
 document.addEventListener("DOMContentLoaded", () => {
   const c = window.CLEWSCO;
